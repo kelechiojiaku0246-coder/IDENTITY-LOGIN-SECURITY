@@ -1,0 +1,43 @@
+ Understanding Identity & Login Security (In Simple Terms)
+Security online basically comes down to one big question:
+Are you really who you say you are  and should you be here?
+That’s what Identity & Access Management (IAM) does. It makes sure:
+1 We know who a person is 2 They prove it 3 They only get access to what they’re allowed 4Their actions are recorded in case something goes wrong
+
+How We Prove Who We Are (Authentication)
+There are a few main ways systems check identity:
+Type
+What it means
+Example
+Something you know           
+     Information only you should know.   
+           Password, PIN
+Something you have
+       A physical item you own
+      Smart card, phone with OTP     code
+Something you are
+      Your unique body/behavior
+Fingerprint, face ID
+The strongest security uses more than one type — this is called MFA (Multi-Factor Authentication). Example: Password + code sent to your phone
+Why Login Security Must Be Done Right
+A good login system should:
+	•	Keep your info private
+	•	Stop hackers from pretending to be you
+	•	Be fast and easy to use
+If it’s too slow or annoying, people find risky shortcuts like writing passwords on sticky notes.
+
+Kerberos — Logging in Once, Accessing Many Things
+In many company networks, especially Windows/Active Directory:
+*    Log in once
+*   System gives you a digital ticket *That ticket lets you access apps, files, and services * Without typing your password over and over
+This system is called Kerberos named after the three-headed dog that guards the underworld.
+
+Remote Login (Like VPN)
+Some older methods exist too:
+	•	PAP — sends passwords as plain text 
+	•	CHAP / MS-CHAPv2 — safer, but only when encrypted
+	•	Kerberos — modern and highly trusted
+
+In Summary
+IAM makes sure the right person gets the right access and keeps the wrong people out.
+That's a huge part of protecting networks from cyber attacks.
